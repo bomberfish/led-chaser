@@ -1,0 +1,4 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","1uF","C_0402_1005Metric_Pad0.74x0.62mm_HandSolder",121.682500,-101.500000,0.000000,bottom
+"C2","0.01uF","C_0402_1005Metric_Pad0.74x0.62mm_HandSolder",121.567500,-104.000000,0.000000,bottom
+"R1","470","C_0402_1005Metric_Pad0.74x0.62mm_HandSolder",112.216250,-74.991469,60.000000,bottom

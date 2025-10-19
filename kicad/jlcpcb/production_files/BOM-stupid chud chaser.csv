@@ -1,0 +1,10 @@
+Comment,Designator,Footprint,LCSC,Quantity
+0.01uF,C2,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,C9900207718,1
+1uF,C1,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,C141382,1
+4017,U1,DIP-16_W7.62mm_LongPads,C34519,1
+470,R1,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,C2098777,1
+Conn_01x02_Pin,J1,PinHeader_1x02_P2.54mm_Vertical,C2905434,1
+LED,"D1,D10,D2,D3,D4,D5,D6,D7,D8,D9",LED_D5.0mm,C99695,10
+NE555P,U2,DIP-8_W7.62mm,C20616346,1
+R,R2,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,C11702,1
+R_Potentiometer,RV1,Potentiometer_Bourns_3386W_Horizontal,C83686,1

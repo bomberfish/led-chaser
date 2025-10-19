@@ -1,0 +1,10 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"D3,D6,D1,D10,D9,D2,D7,D5,D8,D4";"LED_D5.0mm";10;"LED";;;
+2;"J1";"PinHeader_1x02_P2.54mm_Vertical";1;"Conn_01x02_Pin";;;
+3;"U1";"DIP-16_W7.62mm_LongPads";1;"4017";;;
+4;"U2";"DIP-8_W7.62mm";1;"NE555P";;;
+5;"RV1";"Potentiometer_Bourns_3386W_Horizontal";1;"R_Potentiometer";;;
+6;"R2";"R_0402_1005Metric_Pad0.72x0.64mm_HandSolder";1;"R";;;
+7;"C2";"C_0402_1005Metric_Pad0.74x0.62mm_HandSolder";1;"0.01uF";;;
+8;"C1";"C_0402_1005Metric_Pad0.74x0.62mm_HandSolder";1;"1uF";;;
+9;"R1";"C_0402_1005Metric_Pad0.74x0.62mm_HandSolder";1;"470";;;

@@ -1,0 +1,21 @@
+### Footprint positions - created on 2025-10-19T13:59:30-0400 ###
+### Printed by KiCad version 9.0.4
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val              Package                                           PosX       PosY       Rot  Side
+D1        LED              LED_D5.0mm                                    100.5000  -128.5000   90.0000  top
+D2        LED              LED_D5.0mm                                    114.7961  -122.7961  135.0000  top
+D3        LED              LED_D5.0mm                                    125.3868  -110.3687  160.0000  top
+D4        LED              LED_D5.0mm                                    127.0000   -91.5000  -150.0000  top
+D5        LED              LED_D5.0mm                                    116.5000   -76.5000  -120.0000  top
+D6        LED              LED_D5.0mm                                    100.0000   -71.5000  -90.0000  top
+D7        LED              LED_D5.0mm                                     85.0000   -77.0000  -50.0000  top
+D8        LED              LED_D5.0mm                                     74.5465   -92.3426  -15.0000  top
+D9        LED              LED_D5.0mm                                     75.3958  -110.6375   30.0000  top
+D10       LED              LED_D5.0mm                                     85.5984  -122.9016   45.0000  top
+J1        Conn_01x02_Pin   PinHeader_1x02_P2.54mm_Vertical               114.0000  -108.5000  -90.0000  top
+R2        R                R_0402_1005Metric_Pad0.72x0.64mm_HandSolder   121.6525   -99.0000  180.0000  top
+RV1       R_Potentiometer  Potentiometer_Bourns_3386W_Horizontal         109.4600   -89.9175    0.0000  top
+U1        4017             DIP-16_W7.62mm_LongPads                        96.1900   -91.6100    0.0000  top
+U2        NE555P           DIP-8_W7.62mm                                 109.3800   -96.3800    0.0000  top
+## End
